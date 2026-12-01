@@ -52,6 +52,8 @@ Netlify 메일·Forms 화면에는 항목 이름이 영어로 나와요.
   - `click_location` : 버튼 위치 (contact_section 문의하기 / floating 떠 있는 카톡 버튼 / faq 자주 묻는 질문 / form_error 전송 실패 안내 / other 그 밖)
   - `link_url` : 누른 링크 주소
   - 2026-11-01 전까지는 `method`, `link_location`이라는 이름으로 기록됐어요.
+- `quote_cta_click` : 자주 묻는 질문의 '견적 문의' 바로가기를 누를 때 (2026-12-01부터)
+  - `cta_location` : faq-1 ~ faq-10 (몇 번 질문 아래 링크인지) / faq-box (질문 목록 아래 상자)
 
 ## 사이트에 반영하는 법
 
